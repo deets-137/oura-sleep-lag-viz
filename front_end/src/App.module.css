@@ -1,0 +1,9 @@
+/* App.module.css — global shell reset and base typography */
+
+.root {
+  width: 100%;
+  min-height: 100vh;
+  font-family: 'Liberation Serif', Georgia, serif;
+  color: var(--text);
+  background: var(--canvas);
+}

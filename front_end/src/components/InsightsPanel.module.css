@@ -1,0 +1,314 @@
+/* InsightsPanel.module.css */
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 16px;
+  width: 100%;
+}
+
+/* ── Card base ─────────────────────────────────────────────────────────────── */
+
+.card {
+  background: var(--card-bg);
+  border: 1px solid var(--panel-border);
+  backdrop-filter: blur(10px);
+  border-radius: 12px;
+  padding: 18px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  transition: border-color 0.2s, background 0.2s;
+}
+
+.card:hover {
+  border-color: var(--primary);
+  background: var(--card-bg-hover);
+}
+
+.cardTitle {
+  font-family: 'Liberation Serif', Georgia, serif;
+  font-size: 11px;
+  color: var(--text-muted);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.cardBody {
+  font-family: 'Liberation Serif', Georgia, serif;
+  font-size: 12px;
+  color: var(--text-muted);
+  line-height: 1.6;
+  margin: 0;
+}
+
+.cardFootnote {
+  font-family: 'Liberation Serif', Georgia, serif;
+  font-size: 10px;
+  color: var(--text-faint);
+  letter-spacing: 0.04em;
+}
+
+/* ── Stats row ─────────────────────────────────────────────────────────────── */
+
+.statsRow {
+  grid-column: 1 / -1;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.stat {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+.statVal {
+  font-family: 'Liberation Serif', Georgia, serif;
+  font-size: 28px;
+  font-weight: bold;
+  line-height: 1;
+}
+
+.statLabel {
+  font-family: 'Liberation Serif', Georgia, serif;
+  font-size: 11px;
+  color: var(--text-faint);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.divider {
+  width: 1px;
+  height: 40px;
+  background: var(--panel-border);
+}
+
+/* ── Correlation ───────────────────────────────────────────────────────────── */
+
+.corrBlock {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+}
+
+.corrVal {
+  font-family: 'Liberation Serif', Georgia, serif;
+  font-size: 22px;
+  font-weight: bold;
+  text-transform: capitalize;
+}
+
+.corrR {
+  font-family: 'Liberation Serif', Georgia, serif;
+  font-size: 13px;
+  color: var(--text-muted);
+}
+
+.cycleCount {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+}
+
+.cycleBadge {
+  font-family: 'Liberation Serif', Georgia, serif;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.cycleLabel {
+  font-family: 'Liberation Serif', Georgia, serif;
+  font-size: 11px;
+  color: var(--text-faint);
+  line-height: 1.4;
+}
+
+/* ── HRV ───────────────────────────────────────────────────────────────────── */
+
+.hrvHeader {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+}
+
+.trendArrow {
+  font-size: 22px;
+  line-height: 1;
+}
+
+.trendLabel {
+  font-family: 'Liberation Serif', Georgia, serif;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+/* ── Architecture ──────────────────────────────────────────────────────────── */
+
+.archRow {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.archLegend {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  flex: 1;
+}
+
+.archItem {
+  display: grid;
+  grid-template-columns: 10px 1fr auto auto;
+  gap: 8px;
+  align-items: center;
+}
+
+.archDot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+}
+
+.archLabel {
+  font-family: 'Liberation Serif', Georgia, serif;
+  font-size: 12px;
+  color: var(--text);
+}
+
+.archPct {
+  font-family: 'Liberation Serif', Georgia, serif;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.archTarget {
+  font-family: 'Liberation Serif', Georgia, serif;
+  font-size: 10px;
+  color: var(--text-faint);
+}
+
+/* ── Streak ────────────────────────────────────────────────────────────────── */
+
+.streakRow {
+  display: flex;
+  gap: 24px;
+}
+
+.streakStat {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.streakVal {
+  font-family: 'Liberation Serif', Georgia, serif;
+  font-size: 28px;
+  font-weight: bold;
+  line-height: 1;
+}
+
+.streakLabel {
+  font-family: 'Liberation Serif', Georgia, serif;
+  font-size: 11px;
+  color: var(--text-faint);
+}
+
+.alert {
+  background: rgba(252, 92, 101, 0.1);
+  border: 1px solid rgba(252, 92, 101, 0.3);
+  border-radius: 6px;
+  padding: 8px 12px;
+  font-family: 'Liberation Serif', Georgia, serif;
+  font-size: 11px;
+  color: var(--c-bad);
+  line-height: 1.5;
+}
+
+/* ── Bedtime ───────────────────────────────────────────────────────────────── */
+
+.bedtime {
+  font-family: 'Liberation Serif', Georgia, serif;
+  font-size: 32px;
+  font-weight: bold;
+  color: var(--primary);
+  line-height: 1;
+}
+
+/* ── Week cards ────────────────────────────────────────────────────────────── */
+
+.weekCard {}
+
+.weekDates {
+  font-family: 'Liberation Serif', Georgia, serif;
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+.weekStats {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  font-family: 'Liberation Serif', Georgia, serif;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+/* ── Cycle events ──────────────────────────────────────────────────────────── */
+
+.cycleCard {
+  grid-column: 1 / -1;
+}
+
+.eventList {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.eventRow {
+  display: grid;
+  grid-template-columns: 1fr 60px 80px 100px;
+  align-items: center;
+  padding: 6px 10px;
+  border-radius: 6px;
+  background: rgba(252, 92, 101, 0.06);
+  border: 1px solid rgba(252, 92, 101, 0.15);
+  font-family: 'Liberation Serif', Georgia, serif;
+  font-size: 12px;
+  color: var(--text);
+  gap: 8px;
+}
+
+.eventDate {
+  color: var(--text-muted);
+  font-size: 11px;
+}
+
+.eventDays {
+  font-weight: bold;
+  color: var(--c-bad);
+}
+
+.eventScore {
+  font-weight: bold;
+}
+
+.eventHeader {
+  display: grid;
+  grid-template-columns: 1fr 60px 80px 100px;
+  gap: 8px;
+  font-family: 'Liberation Serif', Georgia, serif;
+  font-size: 10px;
+  color: var(--text-faint);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  padding: 0 10px;
+  margin-top: -4px;
+  order: -1;
+}

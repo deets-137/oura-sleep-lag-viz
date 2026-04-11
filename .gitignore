@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.DS_Store
+*.env
+.env
+back_end/node_modules/
+front_end/node_modules/
+data_processing/__pycache__/
+*.pyc

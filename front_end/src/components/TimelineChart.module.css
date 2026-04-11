@@ -1,0 +1,159 @@
+/* TimelineChart.module.css */
+
+.wrapper {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+/* ── Controls ──────────────────────────────────────────────────────────────── */
+
+.controls {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+
+.seriesToggles {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.toggle {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 12px;
+  border-radius: 20px;
+  border: 1px solid var(--panel-border);
+  background: var(--card-bg);
+  color: var(--text-muted);
+  font-family: 'Liberation Serif', Georgia, serif;
+  font-size: 11px;
+  cursor: pointer;
+  transition: border-color 0.2s, color 0.2s, background 0.2s;
+}
+
+.toggle:hover {
+  border-color: var(--primary);
+  color: var(--text);
+}
+
+.toggleActive {
+  border-color: var(--toggle-color, var(--primary));
+  color: var(--text);
+  background: var(--card-bg-hover);
+}
+
+.toggleDot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+/* ── Lag button ────────────────────────────────────────────────────────────── */
+
+.lagBtn {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  padding: 6px 14px;
+  border-radius: 8px;
+  border: 1px solid var(--panel-border);
+  background: var(--card-bg);
+  color: var(--text-muted);
+  font-family: 'Liberation Serif', Georgia, serif;
+  font-size: 12px;
+  cursor: pointer;
+  transition: border-color 0.2s, color 0.2s, background 0.2s;
+}
+
+.lagBtn:hover {
+  border-color: var(--c-readiness);
+  color: var(--text);
+}
+
+.lagActive {
+  border-color: var(--c-readiness);
+  color: var(--c-readiness);
+  background: rgba(78, 205, 196, 0.08);
+}
+
+.lagHint {
+  font-size: 9px;
+  color: var(--text-faint);
+  margin-top: 2px;
+}
+
+/* ── Chart ─────────────────────────────────────────────────────────────────── */
+
+.chartArea {
+  width: 100%;
+}
+
+.chartArea svg {
+  width: 100%;
+}
+
+/* ── Tooltip ───────────────────────────────────────────────────────────────── */
+
+.tooltip {
+  position: absolute;
+  pointer-events: none;
+  background: var(--card-bg);
+  border: 1px solid var(--panel-border);
+  backdrop-filter: blur(12px);
+  border-radius: 8px;
+  padding: 10px 14px;
+  min-width: 170px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+  z-index: 20;
+  font-family: 'Liberation Serif', Georgia, serif;
+}
+
+.tooltip :global(.tl-date) {
+  font-size: 10px;
+  color: var(--text-muted);
+  margin-bottom: 8px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.tooltip :global(.tl-row) {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  color: var(--text);
+  margin: 3px 0;
+}
+
+.tooltip :global(.tl-dot) {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.tooltip :global(.tl-val) {
+  margin-left: auto;
+  font-weight: bold;
+}
+
+/* ── Brush ─────────────────────────────────────────────────────────────────── */
+
+.brushLabel {
+  font-family: 'Liberation Serif', Georgia, serif;
+  font-size: 9px;
+  color: var(--text-faint);
+  text-align: center;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  margin-top: 8px;
+}

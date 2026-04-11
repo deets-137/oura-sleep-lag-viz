@@ -1,0 +1,74 @@
+/* index.css — global resets and base CSS variables */
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  /* Default variables — overridden by applyTheme() on mount */
+  --canvas:           #07091a;
+  --canvas-alt:       #0c0f24;
+  --text:             #e2dff5;
+  --text-muted:       #7b78a8;
+  --text-faint:       #3d3a5e;
+  --primary:          #7c6af0;
+  --primary-dim:      rgba(124,106,240,0.15);
+  --primary-glow:     rgba(124,106,240,0.35);
+  --panel-border:     rgba(124,106,240,0.18);
+  --card-bg:          rgba(12,14,35,0.82);
+  --card-bg-hover:    rgba(20,24,55,0.92);
+  --dots:             rgba(124,106,240,0.06);
+  --c-sleep:          #7c6af0;
+  --c-readiness:      #4ecdc4;
+  --c-hrv:            #a8e6cf;
+  --c-activity:       #f7971e;
+  --c-good:           #00d4aa;
+  --c-warn:           #f7b731;
+  --c-bad:            #fc5c65;
+  --c-deep:           #5b8dee;
+  --c-rem:            #a29bfe;
+  --c-light:          #74b9ff;
+}
+
+body {
+  font-family: 'Liberation Serif', Georgia, serif;
+  background: var(--canvas);
+  color: var(--text);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+button {
+  cursor: pointer;
+  font-family: inherit;
+  border: none;
+  background: none;
+}
+
+a {
+  color: var(--primary);
+  text-decoration: none;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--canvas-alt);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--panel-border);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--primary-dim);
+}
+
+::selection {
+  background: var(--primary-dim);
+  color: var(--text);
+}
